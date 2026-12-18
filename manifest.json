@@ -1,5 +1,1 @@
-{
-  "version": "1.0.1",
-  "gcs_url": "https://raw.githubusercontent.com/syedmudassiralibukhari16-alt/tower-crew-ota/main/gcs_firmware.bin",
-  "ws_url": "https://raw.githubusercontent.com/syedmudassiralibukhari16-alt/tower-crew-ota/main/ws_firmware.bin"
-}
+{"version":"1.0.1","gcsUrl":"https://raw.githubusercontent.com/syedmudassiralibukhari16-alt/tower-crew-ota/main/gcs_firmware.bin","wsUrl":"https://raw.githubusercontent.com/syedmudassiralibukhari16-alt/tower-crew-ota/main/ws_firmware.bin"}
